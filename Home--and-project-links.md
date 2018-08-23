@@ -1,1 +1,1 @@
-Welcome to the java_team_project wiki!
+Class diagram link: https://drive.google.com/file/d/1w7I_zoEBR4DooXnC32XXurOipxTFvu-Y/view?usp=sharing
