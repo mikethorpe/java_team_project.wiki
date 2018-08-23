@@ -2,7 +2,7 @@
 
 Trello task board: https://trello.com/b/vJWhEDNp/javateamprojecttasks
 
-Trello feature board: TBC
+Trello feature board: https://trello.com/b/uAaBjfyo/javateamprojectfeatures
 
 ### Design Documents
 
