@@ -1,1 +1,1 @@
-![](https://photos.app.goo.gl/urEcbKdrhuGuyAf87)
+![](https://github.com/mikethorpe/java_team_project/blob/master/design_docs/IMG_20180822_171300249.jpg)
