@@ -1,6 +1,6 @@
 ### Project management
 
-Trello task board: https://trello.com/b/vJWhEDNp/javateamproject
+Trello task board: https://trello.com/b/vJWhEDNp/javateamprojecttasks
 
 Trello feature board: TBC
 
